@@ -1,0 +1,611 @@
+/* ======================================
+   GOOGLE FONTS
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        -45deg,
+        #ffdce6,
+        #ffeef5,
+        #fff6fb,
+        #ffd4e3
+    );
+
+    background-size:400% 400%;
+
+    animation:gradient 15s ease infinite;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    min-height:100vh;
+
+}
+
+/* ======================================
+        ANIMATED BACKGROUND
+====================================== */
+
+@keyframes gradient{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+.background-hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+/* ======================================
+            PAGE
+====================================== */
+
+.page{
+
+    display:none;
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:80px 20px;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.page.active{
+
+    display:flex;
+
+}
+
+.page.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ======================================
+          GLASS CARD
+====================================== */
+
+.glass-card{
+
+    width:700px;
+
+    max-width:95%;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.28);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+
+        0 20px 60px rgba(0,0,0,.15),
+
+        inset 0 1px 0 rgba(255,255,255,.5);
+
+    text-align:center;
+
+    animation:floatCard 4s ease-in-out infinite;
+
+}
+
+/* ======================================
+        FLOATING CARD
+====================================== */
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ======================================
+          ENVELOPE
+====================================== */
+
+#envelope{
+
+    font-size:95px;
+
+    margin-bottom:25px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+#envelope:hover{
+
+    transform:
+
+        scale(1.12)
+
+        rotate(-8deg);
+
+}
+
+/* ======================================
+          HEADINGS
+====================================== */
+
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:58px;
+
+    color:#ff4b87;
+
+    margin-bottom:25px;
+
+}
+
+p{
+
+    color:#555;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+/* ======================================
+          BUTTONS
+====================================== */
+
+button{
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #ff4b87,
+        #ff8ab5
+    );
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:
+
+        0 12px 25px rgba(255,75,135,.35);
+
+}
+
+button:hover{
+
+    transform:
+
+        translateY(-5px)
+
+        scale(1.05);
+
+    box-shadow:
+
+        0 18px 35px rgba(255,75,135,.45);
+
+}
+
+/* ======================================
+       LETTER SECTION
+====================================== */
+
+.letter-card{
+
+    text-align:left;
+
+}
+
+.letter-card h1{
+
+    text-align:center;
+
+}
+
+#typedLetter{
+
+    margin-top:25px;
+
+    max-height:340px;
+
+    overflow-y:auto;
+
+    white-space:pre-line;
+
+    line-height:2;
+
+    padding-right:15px;
+
+    color:#444;
+
+    font-size:20px;
+
+}
+
+/* ======================================
+      BEAUTIFUL SCROLLBAR
+====================================== */
+
+#typedLetter::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+#typedLetter::-webkit-scrollbar-thumb{
+
+    background:#ff8ab5;
+
+    border-radius:20px;
+
+}
+
+#typedLetter::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/* ======================================
+        BLINKING CURSOR
+====================================== */
+
+.cursor{
+
+    display:inline-block;
+
+    width:2px;
+
+    height:22px;
+
+    background:#ff4b87;
+
+    animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+/* ======================================
+       MOBILE
+====================================== */
+
+@media(max-width:768px){
+
+.glass-card{
+
+    padding:35px;
+
+}
+
+h1{
+
+    font-size:42px;
+
+}
+
+p{
+
+    font-size:18px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+#typedLetter{
+
+    font-size:18px;
+
+}
+
+}
+/* =======================
+        QUIZ
+======================= */
+
+.progress-container{
+
+    width:100%;
+
+    height:12px;
+
+    background:#ffdce7;
+
+    border-radius:30px;
+
+    margin-bottom:35px;
+
+    overflow:hidden;
+
+}
+
+#progressBar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#ff4b87;
+
+    transition:.4s;
+
+}
+
+#questionNumber{
+
+    color:#ff4b87;
+
+    margin-bottom:20px;
+
+}
+
+#question{
+
+    font-size:34px;
+
+    margin:40px 0;
+
+    color:#444;
+
+    min-height:120px;
+
+}
+
+.buttonGroup{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+#funnyMessage{
+
+    height:35px;
+
+    color:#ff4b87;
+
+    font-weight:bold;
+
+}
+/* ===========================
+        MEMORY GALLERY
+=========================== */
+
+.gallery-card{
+
+    width:900px;
+
+    max-width:95%;
+
+    padding:50px;
+
+}
+
+.gallerySubtitle{
+
+    margin-bottom:25px;
+
+    color:#666;
+
+}
+
+#galleryImage{
+
+    width:100%;
+
+    max-width:700px;
+
+    max-height:70vh;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    display:block;
+
+    margin:25px auto;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+    transition:.8s;
+
+}
+
+#galleryCaption{
+
+    font-size:22px;
+
+    color:#444;
+
+    margin-bottom:25px;
+
+}
+/* =======================
+      PROPOSAL PAGE
+======================= */
+
+.proposal-card{
+
+    text-align:center;
+
+    width:850px;
+
+}
+
+#ringImage{
+
+    font-size:120px;
+
+    animation:sparkle 2s infinite;
+
+}
+
+@keyframes ringFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px) rotate(-5deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.proposal-card h2{
+
+    margin:40px 0;
+
+    font-size:38px;
+
+    color:#ff4b87;
+
+}
+#ringImage{
+
+    filter:drop-shadow(0 0 25px rgba(255,215,0,.7));
+
+}
+
+@keyframes sparkle{
+
+    0%{
+
+        transform:scale(1);
+
+        filter:drop-shadow(0 0 10px gold);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+        filter:drop-shadow(0 0 30px gold);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        filter:drop-shadow(0 0 10px gold);
+
+    }
+
+}
+
+#ringImage{
+
+    animation:sparkle 2s infinite;
+}
